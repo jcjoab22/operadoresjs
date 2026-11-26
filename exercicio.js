@@ -33,7 +33,10 @@
    const ticketMedio = faturamentoBruto / totalClientes;
    const sobraCookies = totalCookies % capacidadeCaixa;
 
-
+   console.log("Faturamento Bruto:", faturamentoBruto);
+   console.log("Faturamento Líquido:", faturamentoLiquido);
+   console.log("Ticket Médio:", ticketMedio);
+   console.log("Sobra de Cookies:", sobraCookies);
 
 /* ==========================================================================
    EXERCÍCIO 2: VALIDAÇÃO DE CADASTRO E COMPRA
@@ -56,7 +59,17 @@
    5. O saldo do cliente cobre o valor da compra?
    ========================================================================== */
 
+   const idadeInformada = 17;
+   const codigoFormulario = "100";
+   const codigoBanco = 100;
+   const saldoDisponivel = 250.00;
+   const valorConpra = 250.00;
 
+   console.log("Maioridade civil:", idadeInformada >= 18);
+   console.log("Código confere apenas pelo valor:", codigoFormulario == codigoBanco);
+   console.log("Código confere por valor e tipo:", codigoFormulario === codigoBanco);
+   console.log("Tipo do código digitado difere do banco:", codigoFormulario !== codigoBanco);
+   console.log("Saldo cobre a compra:", saldoDisponivel >= valorCompra);
 
 
 
