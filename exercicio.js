@@ -95,51 +95,19 @@
       partir de 300 reais que possuam cupom promocional.
    ========================================================================== */
 
-// EXERCÍCIO 1: FECHAMENTO DE VENDAS
-const precoCafe = 8.50;
-const quantidadeCafe = 42;
-const precoBolo = 12.00;
-const quantidadeBolo = 18;
-const taxaOperacional = 15.00;
-const totalClientes = 30;
-const totalCookies = 125;
-const capacidadeCaixa = 6;
+    const valorCompraBeneficios = 220;
+    const clientePremium = false;
+    const possuiCupom = true;
+    const enderecoRestrito = false;
+    const clienteEstudande = true;
+    const idadeCliente = 22;
 
-const faturamentoBruto = (precoCafe * quantidadeCafe) + (precoBolo * quantidadeBolo);
-const faturamentoLiquido = faturamentoBruto - taxaOperacional;
-const ticketMedio = faturamentoBruto / totalClientes;
-const sobraCookies = totalCookies % capacidadeCaixa;
+    const freteGratis = (valorCompraBeneficios >= 200 || clientePremium) && !enderecoRestrito;
+    const descontoUniversitario = cloenteEstudante && idadeCliente <= 29;
+    const acessoVip = ClientePremium || (valorCompraBeneficios >= 300 && possuiCupom)
 
-console.log("Faturamento Bruto:", faturamentoBruto);
-console.log("Faturamento Líquido:", faturamentoLiquido);
-console.log("Ticket Médio:", ticketMedio);
-console.log("Sobra de Cookies:", sobraCookies);
+    console.log("Frete grátis:", fretiGratis);
+    console.log("Desconto universitatário:", descontoUniversitario);
+    console.log("Acesso à áres VIP:", acessoVip);
+   
 
-// EXERCÍCIO 2: VALIDAÇÃO DE CADASTRO E COMPRA
-const idadeInformada = 17;
-const codigoFormulario = "100";
-const codigoBanco = 100;
-const saldoDisponivel = 250.00;
-const valorCompra = 250.00;
-
-console.log("Maioridade civil:", idadeInformada >= 18);
-console.log("Código confere apenas pelo valor:", codigoFormulario == codigoBanco);
-console.log("Código confere por valor e tipo:", codigoFormulario === codigoBanco);
-console.log("Tipo do código digitado difere do banco:", codigoFormulario !== codigoBanco);
-console.log("Saldo cobre a compra:", saldoDisponivel >= valorCompra);
-
-// EXERCÍCIO 3: CONCESSÃO DE BENEFÍCIOS
-const valorCompraBeneficios = 220;
-const clientePremium = false;
-const possuiCupom = true;
-const enderecoRestrito = false;
-const clienteEstudante = true;
-const idadeCliente = 22;
-
-const freteGratis = (valorCompraBeneficios >= 200 || clientePremium) && !enderecoRestrito;
-const descontoUniversitario = clienteEstudante && idadeCliente <= 29;
-const acessoVip = clientePremium || (valorCompraBeneficios >= 300 && possuiCupom);
-
-console.log("Frete grátis:", freteGratis);
-console.log("Desconto universitário:", descontoUniversitario);
-console.log("Acesso à área VIP:", acessoVip);
